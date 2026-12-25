@@ -39,7 +39,7 @@ SPECS = [
     (4,  "hopper_sparse_mla_merge",       FAST_CUDA_FLAGS,      [],            []),
     (5,  "hopper_block_rejection_sample", STRICT_CUDA_FLAGS,    [],            []),
     (6,  "hopper_sharded_rs_v2",          STRICT_CUDA_FLAGS,    [],            []),
-    (7,  "hopper_megakernel",             FAST_CUDA_FLAGS,      [],            []),
+#    (7,  "hopper_megakernel",             FAST_CUDA_FLAGS,      [],            []),
     (8,  "hopper_mhc_prod",               FAST_CUDA_FLAGS,      [],            []),
     (9,  "hopper_sparse_mla_fused",       FAST_CUDA_FLAGS,      [],            []),
     # Wave-1 & Wave-2 P2/P3 production & experimental extensions
