@@ -124,6 +124,6 @@ RUN chmod 0755 /usr/local/bin/ds-v41-entrypoint.sh
 EXPOSE 8000
 
 HEALTHCHECK --interval=30s --timeout=10s --start-period=30m --retries=3 \
-    CMD-SHELL curl -fsS "http://127.0.0.1:${PORT:-8000}/health" >/dev/null || exit 1
+    CMD curl -fsS "http://127.0.0.1:${PORT:-8000}/health" >/dev/null || exit 1
 
 ENTRYPOINT ["/usr/local/bin/ds-v41-entrypoint.sh"]
